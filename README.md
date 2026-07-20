@@ -1,4 +1,4 @@
-# 📊 Job Market Analysis Dashboard
+# 📊Job Market Analysis Dashboard
 
 ## Overview
 Analyzed job market datasets to uncover trends in job demand, required skills, and salary distributions using Python.
